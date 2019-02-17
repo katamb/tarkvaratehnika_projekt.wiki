@@ -5,10 +5,11 @@ Laseb firmadel, asutustel avaldada teadustöö teemasid ja võimaldab tudengitel
 * Mälupõhine andmebaas
 * Kuulutuste vaatamine
 * Kuulutuste postitamine
+* Failide üleslaadimine
 * Esialgse disaini ja flow paika panemine
 
 ## 2. iteratsioon:
-* Failide üleslaadimine
+* Otsing
 * Kuulutustele vastamine
 * Registreerimine
 * Sisselogimine
