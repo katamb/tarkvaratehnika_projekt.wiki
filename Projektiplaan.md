@@ -10,6 +10,7 @@ Laseb firmadel, asutustel avaldada teadustöö teemasid ja võimaldab tudengitel
 
 ## 2. iteratsioon:
 * Otsing
+* Lehekülgedeks jagamine
 * Kuulutustele vastamine
 * Registreerimine
 * Sisselogimine
