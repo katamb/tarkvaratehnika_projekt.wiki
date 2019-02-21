@@ -2,7 +2,7 @@
 ### Front-end:
 * https://scotch.io/courses/getting-started-with-vue/processing-a-form-with-vue
 * https://github.com/axios/axios
-* https://getbootstrap.com/docs/4.0/components/navbar/?
+* https://getbootstrap.com/docs/4.0/components/navbar/
 * https://www.w3schools.com/css/css_form.asp
 * https://stackoverflow.com/questions/46083220/how-to-vuejs-router-link-active-style
 
@@ -12,3 +12,4 @@
 * https://spring.io/guides/gs/uploading-files/
 * https://stackoverflow.com/questions/30558784/spring-rest-controller-return-specific-fields
 * https://www.baeldung.com/rest-api-pagination-in-spring
+* https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
