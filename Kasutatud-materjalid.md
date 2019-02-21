@@ -11,3 +11,4 @@
 * https://www.callicoder.com/spring-boot-file-upload-download-rest-api-example/
 * https://spring.io/guides/gs/uploading-files/
 * https://stackoverflow.com/questions/30558784/spring-rest-controller-return-specific-fields
+* https://www.baeldung.com/rest-api-pagination-in-spring
