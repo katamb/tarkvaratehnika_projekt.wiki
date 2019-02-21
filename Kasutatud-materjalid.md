@@ -10,3 +10,4 @@
 * https://hellokoding.com/registration-and-login-example-with-spring-security-spring-boot-spring-data-jpa-hsql-jsp/
 * https://www.callicoder.com/spring-boot-file-upload-download-rest-api-example/
 * https://spring.io/guides/gs/uploading-files/
+* https://stackoverflow.com/questions/30558784/spring-rest-controller-return-specific-fields
