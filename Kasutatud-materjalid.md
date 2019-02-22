@@ -13,3 +13,4 @@
 * https://stackoverflow.com/questions/30558784/spring-rest-controller-return-specific-fields
 * https://www.baeldung.com/rest-api-pagination-in-spring
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
+* http://appsdeveloperblog.com/rest-pagination-tutorial-with-spring-mvc/
