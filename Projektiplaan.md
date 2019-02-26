@@ -7,14 +7,14 @@ Laseb firmadel, asutustel avaldada teadustöö teemasid ja võimaldab tudengitel
 * Kuulutuste postitamine
 * Failide üleslaadimine
 * Esialgse disaini ja flow paika panemine
+* Lehekülgedeks jagamine
+* Kuulutustele vastamine
 
 ## 2. iteratsioon:
 * Otsing
-* Lehekülgedeks jagamine
-* Kuulutustele vastamine
 * Registreerimine
 * Sisselogimine
-* Päris andmebaasile üleminek
+* Päris andmebaasile üleminek (?)
 
 ## 3. iteratsioon:
 * Ajalugu - mis probleeme kasutaja on edukalt lahendanud
