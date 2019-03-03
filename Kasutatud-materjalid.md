@@ -15,3 +15,4 @@
 * https://www.baeldung.com/rest-api-pagination-in-spring
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 * http://appsdeveloperblog.com/rest-pagination-tutorial-with-spring-mvc/
+* https://auth0.com/blog/implementing-jwt-authentication-on-spring-boot/?fbclid=IwAR03CKfmEmxbk006b4azzUe4XVb8IA2mk36wNtwdrznm25wCLFWw2mOIWGk
