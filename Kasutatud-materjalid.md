@@ -7,6 +7,7 @@
 * https://stackoverflow.com/questions/46083220/how-to-vuejs-router-link-active-style
 * https://blog.benestudio.co/custom-file-upload-button-with-pure-css-5aacf39aa0a
 * https://www.codeply.com/go/x8Wd1AhKUa/bootstrap-4-navbar-with-login-form
+* https://sweetalert2.github.io/#examples
 
 ### Back-end:
 * https://hellokoding.com/registration-and-login-example-with-spring-security-spring-boot-spring-data-jpa-hsql-jsp/
