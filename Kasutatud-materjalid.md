@@ -20,3 +20,4 @@
 * https://auth0.com/blog/implementing-jwt-authentication-on-spring-boot/?fbclid=IwAR03CKfmEmxbk006b4azzUe4XVb8IA2mk36wNtwdrznm25wCLFWw2mOIWGk 
 * https://memorynotfound.com/spring-security-user-registration-example-thymeleaf/ 
 * https://www.baeldung.com/registration-with-spring-mvc-and-spring-security
+* https://www.baeldung.com/spring-boot-testing
