@@ -2,7 +2,7 @@
 Kasutame Spring Security @PreAuthorize meetodit, kus anname andmetele ligipääsu vaid kasutajale endale ja andminile. Proovisime Postmanis teise kasutaja alt muuta esimese kasutaja postitust ja see andis 403 - Unauthorized errori.
 
 ## Failide üleslaadimine:
-Praegu lubatakse üles laadida igat tüüpi faile - edaspidi tuleks piirata lubatud failitüüpe ja faile kontrollida. 
+Failitüüpe kontrollime ja lubame üles laadida vaid mittekäivitatavaid faile.
 Kõik saavad ligi kõigi teiste poolt postitatud failidele - nii see mõeldud ongi.
 
 ## SQL-injection:
