@@ -10,3 +10,5 @@ Mittefunktsionaalsed nõuded:
 * Front-end ja back-end on eraldiseisvad, s.t. et back-end on realiseeritud API'na.
 * Faile hoitakse andmebaasist eraldi, failide jaoks on eraldi kaitstud kaust.
 * Front-end disain peab olema kasutatav ka mobiilis.
+* Kõik salasõnad peavad olema salvestatud räsitud+soolatud kujul.
+* Rakendus peab olema tõlgitav teistesse keeltesse, see tähendab, et character encoding on seatud 'UTF-8' ja kirjelduste muutumisel lühemaks või pikemaks peab rakendus olema kasutatav.
