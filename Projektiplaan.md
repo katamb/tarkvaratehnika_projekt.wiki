@@ -16,10 +16,13 @@ Laseb firmadel, asutustel avaldada teadustöö teemasid ja võimaldab tudengitel
 * Sisselogimine
 * Postituste/vastuste muutmine
 * Postituste/vastuste kustutamine
-* Päris andmebaasile üleminek (?)
+* Testid
+* Mobiilivaated
 
 ## 3. iteratsioon:
-* Ajalugu - mis probleeme kasutaja on edukalt lahendanud
-* Rating - kui hea lahendus on/kas vastab nõuetele
+* Hindamine - vastustele hinnete andmine (upvote/downvote)
+* Adminile võimalus kõiki postitusi muuta/kustutada
+* Andmebaasi ja DTO osa korrastamine (praegu liigub ebavajalikult palju infot)
 * Testimine (töökindlus ja turvalisus)
-
+* Päris andmebaasile üleminek (?)
+* AWS (?)
