@@ -21,3 +21,4 @@
 * https://memorynotfound.com/spring-security-user-registration-example-thymeleaf/ 
 * https://www.baeldung.com/registration-with-spring-mvc-and-spring-security
 * https://www.baeldung.com/spring-boot-testing
+* https://jrebel.com/rebellabs/how-to-use-jpa-correctly-to-avoid-complaints-of-a-slow-application/
