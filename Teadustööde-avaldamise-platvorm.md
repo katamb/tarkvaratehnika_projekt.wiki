@@ -1,0 +1,1 @@
+Meie arendame toodet, mille eesmärgiks on tekitada üks kindel koht, kuhu firmad, ülikoolid ja muud asutused saavad postitada teadustööde teemasid. See võimaldaks üliõpilastel nii leida endale lõputöö teema kui ka saada ideid varasemalt postitatud ideedest. 
