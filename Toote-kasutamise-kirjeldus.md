@@ -1,4 +1,4 @@
-**# Back-end**
+# Back-end
 
 ## Entity
 
@@ -17,7 +17,7 @@ Antud joonistel saab näha, andmestiku kasutamise diagrammi.
 
 ![59679707_1241715015988539_713420039532838912_n](https://user-images.githubusercontent.com/47386600/57191364-4b5b5900-6f2d-11e9-8219-990329d91c7c.png)
 
-**# Front-end**
+# Front-end
 
 Meie veebilehe saab kasutada ilma sisselogimiseta, kuid aga koos mõnede piirangutega. Näiteks uudistaja saab vaadata postitusi/vastsuseid ja otsida ka mõnda kidlat ka, kuid aga ta ei saa ilma sisse logimist teha enda probleemi jaoks postituse või kirjutada oma poolt vastuse.
 Kui inimesel pole oma profiili, siis saab ta ennast registreerida ja selle järgi ka edaspidi lehte kasutada. Juhul, kui kasutaja unustab oma salasõna, on võimalik ka seda taastada. Kui profiil on juba olemas, siis saab enda poolt teha postitusi/vastuseid ja ka kustutada omalt poolt tehtud asju. Enda töid võib kasutaja leida 'My Activities' all. Kui kasutaja poolt tegevus õnnestus või ebaõnnestus, siis tuleb Vue.swal pop uppina teade.
